@@ -1,5 +1,20 @@
 {
-    "cash": 1000.0,
-    "positions": {},
+    "cash": 975.0,
+    "positions": {
+        "SPT": {
+            "dir": "long",
+            "entry": 9.119999885559082,
+            "shares": 2.741228104573318,
+            "invested_amount": 25.0,
+            "current_sl": 9.046238362448555,
+            "tp": 10.08,
+            "sl_history": [
+                9.05
+            ],
+            "max_price": 9.119999885559082,
+            "min_price": 9.119999885559082,
+            "last_checked_timestamp": "2026-12-22T19:30:00+00:00"
+        }
+    },
     "last_weekly_report_date": "2026-W51"
 }
