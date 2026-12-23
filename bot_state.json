@@ -1,19 +1,19 @@
 {
-    "cash": 975.0,
+    "cash": 974.7728028398133,
     "positions": {
-        "SPT": {
+        "XPOF": {
             "dir": "long",
-            "entry": 9.119999885559082,
-            "shares": 2.741228104573318,
+            "entry": 4.800000190734863,
+            "shares": 5.20833312637277,
             "invested_amount": 25.0,
-            "current_sl": 9.046238362448555,
-            "tp": 10.08,
+            "current_sl": 4.7471428394317625,
+            "tp": 5.08,
             "sl_history": [
-                9.05
+                4.75
             ],
-            "max_price": 9.270000457763672,
-            "min_price": 9.119999885559082,
-            "last_checked_timestamp": "2026-12-22T20:45:00+00:00"
+            "max_price": 4.800000190734863,
+            "min_price": 4.800000190734863,
+            "last_checked_timestamp": "2026-12-23T19:15:00+00:00"
         }
     },
     "last_weekly_report_date": "2026-W51"
