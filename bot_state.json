@@ -1,20 +1,5 @@
 {
-    "cash": 974.7728028398133,
-    "positions": {
-        "XPOF": {
-            "dir": "long",
-            "entry": 4.800000190734863,
-            "shares": 5.20833312637277,
-            "invested_amount": 25.0,
-            "current_sl": 4.7471428394317625,
-            "tp": 5.08,
-            "sl_history": [
-                4.75
-            ],
-            "max_price": 4.880000114440918,
-            "min_price": 4.800000190734863,
-            "last_checked_timestamp": "2026-12-24T17:45:00+00:00"
-        }
-    },
+    "cash": 999.1228009771681,
+    "positions": {},
     "last_weekly_report_date": "2026-W52"
 }
