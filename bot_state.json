@@ -1,20 +1,5 @@
 {
-    "cash": 974.1447309527389,
-    "positions": {
-        "CSGP": {
-            "dir": "long",
-            "entry": 31.684999465942383,
-            "shares": 0.788324773408239,
-            "invested_amount": 24.978070024429204,
-            "current_sl": 31.338179997035436,
-            "tp": 34.38,
-            "sl_history": [
-                31.34
-            ],
-            "max_price": 31.924999237060547,
-            "min_price": 31.684999465942383,
-            "last_checked_timestamp": "2026-12-29T20:30:00+00:00"
-        }
-    },
+    "cash": 998.8244165279041,
+    "positions": {},
     "last_weekly_report_date": "2026-W52"
 }
